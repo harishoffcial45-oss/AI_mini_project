@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Fresh, feel-good food made with care at The Good Table."
+    />
+    <title>The Good Table | Fresh food, good company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="The Good Table home">
+          <span class="brand-mark" aria-hidden="true">g.</span>
+          <span>The Good Table</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-links"
+          aria-label="Open navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="primary-links">
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#about">About us</a>
+          <a href="#contact">Contact</a>
+          <a class="cart-link" href="#menu" aria-label="Cart, 0 items">
+            Your bag <span class="cart-count" aria-live="polite">0</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> GOOD FOOD, GOOD MOOD</p>
+            <h1>A little more joy on <em>your plate.</em></h1>
+            <p class="hero-description">
+              Feel-good favourites, made fresh and served with a generous side
+              of sunshine. Your table is waiting.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#menu">Explore the menu <span aria-hidden="true">→</span></a>
+              <a class="text-link" href="#about">Our little story <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-note">
+              <span class="note-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <span>Loved by locals, made for sharing</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                alt="A colourful fresh salad with greens, tomatoes and seasonal vegetables"
+              />
+            </div>
+            <div class="image-sticker"><span>FRESH</span><strong>every<br />day</strong></div>
+            <div class="hero-caption"><span class="caption-dot"></span> A good day starts with good food</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section section" id="menu">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> MADE WITH A LITTLE EXTRA LOVE</p>
+              <h2>Find your <em>favourite.</em></h2>
+            </div>
+            <p class="section-intro">
+              Fresh ingredients, happy flavours, and something delicious for
+              everyone at the table.
+            </p>
+          </div>
+          <div class="menu-toolbar">
+            <div class="filter-list" role="group" aria-label="Filter menu by category">
+              <button class="filter-button active" type="button" data-filter="All" aria-pressed="true">Everything</button>
+              <button class="filter-button" type="button" data-filter="Veg" aria-pressed="false">Veg</button>
+              <button class="filter-button" type="button" data-filter="Non-Veg" aria-pressed="false">Non-veg</button>
+              <button class="filter-button" type="button" data-filter="Desserts" aria-pressed="false">Desserts</button>
+            </div>
+            <span class="menu-note">A few of today's good things <span aria-hidden="true">✳</span></span>
+          </div>
+          <div class="menu-grid" id="menu-grid" aria-live="polite">
+            <article class="menu-card" data-category="Veg">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Fresh harvest bowl with greens and vegetables" loading="lazy" />
+                <span class="category-tag">VEG</span>
+              </div>
+              <div class="card-content">
+                <div class="card-title-row"><h3>Garden glow bowl</h3><span class="price">$12</span></div>
+                <p>Crunchy greens, avocado, roasted chickpeas and lemon-tahini sunshine.</p>
+                <button class="add-button" type="button" data-name="Garden glow bowl">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </article>
+            <article class="menu-card" data-category="Non-Veg">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Smoky grilled chicken served fresh from the grill" loading="lazy" />
+                <span class="category-tag">NON-VEG</span>
+              </div>
+              <div class="card-content">
+                <div class="card-title-row"><h3>Smoky grill plate</h3><span class="price">$16</span></div>
+                <p>Juicy grilled chicken, herby rice and a bright, tangy house sauce.</p>
+                <button class="add-button" type="button" data-name="Smoky grill plate">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </article>
+            <article class="menu-card" data-category="Veg">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Freshly baked pizza topped with colourful vegetables" loading="lazy" />
+                <span class="category-tag">VEG</span>
+              </div>
+              <div class="card-content">
+                <div class="card-title-row"><h3>Market-day pizza</h3><span class="price">$14</span></div>
+                <p>Stone-baked, tomatoey and piled high with the best of the market.</p>
+                <button class="add-button" type="button" data-name="Market-day pizza">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </article>
+            <article class="menu-card" data-category="Desserts">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="A rich chocolate cake ready to share" loading="lazy" />
+                <span class="category-tag">DESSERT</span>
+              </div>
+              <div class="card-content">
+                <div class="card-title-row"><h3>Chocolate cloud cake</h3><span class="price">$8</span></div>
+                <p>Deep chocolate, a soft crumb and a little whipped cream on top.</p>
+                <button class="add-button" type="button" data-name="Chocolate cloud cake">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </article>
+            <article class="menu-card new-item" data-category="Veg">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="A warm bowl of spiced soup with fresh herbs" loading="lazy" />
+                <span class="category-tag">VEG</span><span class="new-tag">NEW</span>
+              </div>
+              <div class="card-content">
+                <div class="card-title-row"><h3>Golden lentil soup</h3><span class="price">$10</span></div>
+                <p>Slow-simmered lentils, warming spices and a swirl of coconut cream.</p>
+                <button class="add-button" type="button" data-name="Golden lentil soup">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </article>
+            <article class="menu-card new-item" data-category="Desserts">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Creamy dessert topped with fresh berries" loading="lazy" />
+                <span class="category-tag">DESSERT</span><span class="new-tag">NEW</span>
+              </div>
+              <div class="card-content">
+                <div class="card-title-row"><h3>Berry cheesecake pot</h3><span class="price">$9</span></div>
+                <p>Silky cheesecake cream, buttery crumbs and a bright berry swirl.</p>
+                <button class="add-button" type="button" data-name="Berry cheesecake pot">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </article>
+          </div>
+          <p class="empty-message" id="empty-message" hidden>No dishes in this category just yet. Check back soon!</p>
+        </div>
+      </section>
+
+      <section class="about-section section" id="about">
+        <div class="container about-grid">
+          <div class="about-visual">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Friends sharing a meal around a restaurant table" loading="lazy" />
+            <span class="about-stamp">GOOD FOOD<br />GOOD PEOPLE</span>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow"><span></span> A PLACE AT OUR TABLE</p>
+            <h2>Made for people.<br />Made with <em>heart.</em></h2>
+            <p>
+              The Good Table began with one simple idea: the best meals make
+              ordinary days feel a little more special. We cook from scratch,
+              work with fresh seasonal ingredients, and always save you a seat.
+            </p>
+            <p>
+              Come for a quick lunch, stay for one more story. Around here,
+              there's always room for one more.
+            </p>
+            <a class="text-link" href="#contact">Come say hello <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow"><span></span> WE'RE SAVING YOU A SEAT</p>
+            <h2>Let's make it <em>a good one.</em></h2>
+            <p>Questions, a table for your crew, or just craving something lovely? Drop us a note.</p>
+            <div class="contact-details">
+              <p><span class="detail-icon" aria-hidden="true">⌖</span><span><strong>Find us</strong><br />24 Market Lane, Sunnyvale</span></p>
+              <p><span class="detail-icon" aria-hidden="true">◷</span><span><strong>Come by</strong><br />Every day, 11am – 9pm</span></p>
+              <p><span class="detail-icon" aria-hidden="true">✉</span><span><strong>Say hello</strong><br /><a href="mailto:hello@thegoodtable.example">hello@thegoodtable.example</a></span></p>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <h3>Send us a little note</h3>
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="How should we call you?" required minlength="2" />
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <label for="message">What's on your mind?</label>
+            <textarea id="message" name="message" rows="4" placeholder="A booking, a question, a food daydream..." required minlength="10"></textarea>
+            <button class="button button-primary submit-button" type="submit">Send your note <span aria-hidden="true">→</span></button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">g.</span><span>The Good Table</span></a>
+        <p>Made fresh, shared with love. <span aria-hidden="true">♥</span></p>
+        <a class="back-top" href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
